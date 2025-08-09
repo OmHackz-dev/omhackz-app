@@ -1,0 +1,103 @@
+{
+  "projects": [
+    {
+      "id": "portfolio-site",
+      "name": "Portfolio",
+      "icon": {
+        "type": "image",
+        "value": "https://raw.githubusercontent.com/OmSarkar-dev/Omsarkar-dev/refs/heads/main/images/profile.png"
+      },
+      "description": "My personal portfolio showcasing my work and skills",
+      "url": "https://omhackz.vercel.app",
+      "category": "Web"
+    },
+    {
+      "id": "note-fx",
+      "name": "Note Fx",
+      "icon": {
+        "type": "image",
+        "value": "https://note-fx.vercel.app/favicon.png"
+      },
+      "description": "An Note Based site for free storing notes",
+      "url": "https://note-fx.vercel.app",
+      "category": "Web"
+    },
+    {
+      "id": "What-color-is-that",
+      "name": "What Color",
+      "icon": {
+        "type": "emoji",
+        "value": "🌈"
+      },
+      "description": "Get Name for any color you want",
+      "url": "https://omsarkar-dev.github.io/what-colour-is-that/",
+      "category": "App"
+    },
+    {
+      "id": "weather-now",
+      "name": "Weather Now",
+      "icon": {
+        "type": "image",
+        "value": "https://openweathermap.org/img/wn/10d@2x.png"
+      },
+      "description": "An app with 24/7 live weather",
+      "url": "https://weather-now-om.vercel.app/",
+      "category": "Web"
+    },
+    {
+      "id": "en-dcode",
+      "name": "EnDcode",
+      "icon": {
+        "type": "image",
+        "value": "https://en-dcode.vercel.app/favicon.ico"
+      },
+      "description": "Free Text Encoding and Decoding for over 40+ codes",
+      "url": "https://en-dcode.vercel.app",
+      "category": "Tools"
+    },
+    {
+      "id": "Raw-Me",
+      "name": "Raw Me",
+      "icon": {
+        "type": "image",
+        "value": "https://raw-me.vercel.app/favicon.jpeg"
+      },
+      "description": "Share your code and text instantly with syntax highlighting and preview",
+      "url": "https://raw-me.vercel.app/",
+      "category": "App"
+    },
+    {
+      "id": "chat-app",
+      "name": "Chat App",
+      "icon": {
+        "type": "emoji",
+        "value": "💬"
+      },
+      "description": "Real-time messaging application - Coming Soon",
+      "url": "#",
+      "category": "Web"
+    },
+    {
+      "id": "game-project",
+      "name": "Game",
+      "icon": {
+        "type": "emoji",
+        "value": "🎮"
+      },
+      "description": "Browser-based puzzle game - In Development",
+      "url": "#",
+      "category": "Game"
+    },
+    {
+      "id": "Chosen-Mods",
+      "name": "Om's mods",
+      "icon": {
+        "type": "emoji",
+        "value": "⚙️"
+      },
+      "description": "W mods for java 1.21.4",
+      "url": "https://om-mods.vercel.app/",
+      "category": "Mods"
+    }
+  ]
+}
